@@ -1,18 +1,23 @@
 package hangman
 
-func Words(Reponse string, mot string) bool {
-	result := false
+import "fmt"
+
+func Words(Reponse, mot string, PointM int) int {
 	if LetterOrWords(Reponse) == 2 {
 		if Reponse == mot {
-			return true // mettre quelque chose pour allez à la scène de victoire
+			PointM = 777
+			return PointM // mettre quelque chose pour allez à la scène de victoire
 		} else {
-			PointM += 1
+			PointM++
 			return PointM
 		}
+	} else if LetterOrWords(Reponse) == 1 {
+		fmt.Print(Affiche_mot(Reponse, mot))
+		return PointM
 	} else {
-		hangman.Affiche_mot()
+		// Pour redemander si ya aucune truc
 	}
-
+	return PointM
 }
 
 func LetterOrWords(Reponse string) int {
@@ -25,13 +30,13 @@ func LetterOrWords(Reponse string) int {
 	}
 }
 
-func Affiche_mot(i, incomplet, mot string) string {
+func Affiche_mot(i, mot string) string {
 	new_word := ""
-	for _, char := range incomplet {
+	for _, char := range mot {
 		if i == string(char) {
-			new_word += i
+			new_word += " " + i
 		} else {
-			new_word += string(char)
+			new_word += " " + "_"
 		}
 	}
 	return new_word
