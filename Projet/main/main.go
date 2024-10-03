@@ -1,12 +1,15 @@
 package main
 
 import (
+	"fmt"
 	"hangman"
-	"os"
 )
 
 func main() {
-	leter := os.Args[1:] // a modifier pour faire une demande d'entrer
+	var i string
+	fmt.Print("Choisissez une lettre : ")
+	fmt.Scan(&i)
+	// leter := os.Args[1:] // a modifier pour faire une demande d'entrer
 	mot := hangman.Exfiltration()
-	hangman.Words(leter string, mot string)
+	hangman.Words(i, mot)
 }
