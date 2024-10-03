@@ -10,3 +10,11 @@ func Words(leter string, mot string) bool {
 	}
 	return result
 }
+
+func LetterOrWords(??) bool{
+	if len(??) <= 1 {
+		return false
+	}else{
+		return true
+	}
+}
