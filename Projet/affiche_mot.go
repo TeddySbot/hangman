@@ -1,11 +1,13 @@
 package hangman
 
-import "fmt"
-
-func Affiche_mot(mot string) {
-	incomplet := ""
-	for i := 0; i < len(mot); i++ {
-		incomplet += " " + "_"
+func Affiche_mot(i, incomplet, mot string) string {
+	new_word := ""
+	for _, char := range incomplet {
+		if i == string(char) {
+			new_word += i
+		} else {
+			new_word += string(char)
+		}
 	}
-	fmt.Print(incomplet)
+	return new_word
 }
