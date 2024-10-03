@@ -11,5 +11,5 @@ func main() {
 	fmt.Scan(&i)
 	// leter := os.Args[1:] // a modifier pour faire une demande d'entrer
 	mot := hangman.Exfiltration()
-	hangman.Words(i, mot)
+	fmt.Print(hangman.Words(i, mot))
 }
