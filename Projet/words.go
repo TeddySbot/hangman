@@ -10,3 +10,7 @@ func Words(leter, mot) { // il va manquer la longueur du mot.
 	}
 
 }
+
+//leter := os.Args[1:]
+//hangman.Words(leter, hangman.Exfiltration)
+//}
