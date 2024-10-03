@@ -2,34 +2,32 @@ package hangman
 
 func Words(Reponse string, mot string) string {
 	result := ""
-	if LetterOrWords(Reponse) == false {
+	if LetterOrWords(Reponse) == 2 {
+		if Reponse == mot {
+			return quelquechose // mettre quelque chose pour allez à la scène de victoire
+		} else {
+			PointM += 1
+			return PointM
+		}
+	} else {
 		for i := 0; i < len(mot); i++ {
-			if reponse == mot {
-				return quelquechose// mettre quelque chose pour allez à la scène de victoire
-			}else{
+			if Reponse != string(mot[i]) && i < len(mot) {
+				continue
+			} else {
 				PointM += 1
 				return PointM
-			}
-		}
-	}else{
-		for  i := 0; i < len(mot); i++ {
-			if reponse != string(mot[i]) && i < len(mot) {
-				continue
-			}else{
-				PointM  += 1
-				return  PointM
 			}
 		}
 
 	}
 }
 
-func LetterOrWords(??) int{
-	if len(??) > 1 {
+func LetterOrWords(Reponse string) int {
+	if len(Reponse) > 1 {
 		return 2
-	}else if  len(??) == 1 {
+	} else if len(Reponse) == 1 {
 		return 1
-	}else{
-		return  0
+	} else {
+		return 0
 	}
 }
