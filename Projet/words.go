@@ -1,10 +1,12 @@
-package projet
+package hangman
 
 func Words(leter, mot) { // il va manquer la longueur du mot.
 	result := false
 	for i := 0; i < len(mot); i++ {
-		if leter 
-		
+		if leter == mot(i) {
+			// faire une boucle pour verifier chaque lettre
+		}
+
 	}
 
 }
