@@ -8,6 +8,7 @@ import (
 
 func main() {
 	fmt.Println("Dites moi ta lettre :")
-	truewords := os.Args[1:]
-	projet.Words(truewords)
+	leter := os.Args[1:]
+	mot := "ton os de merde" // mettre la longueur du mot
+	projet.Words(leter, mot)
 }
