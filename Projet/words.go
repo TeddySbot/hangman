@@ -1,4 +1,4 @@
-package projet
+package hangman
 
 func main() {
 
