@@ -36,11 +36,11 @@ func Error(echoue){ // sur le main il faut créé une boucle ou à chaque echec 
 	}else if echoue == 7 {
 		result = "
 		--------+
-		|   |
-		O   |
-	   /|   |
-		    |
-			|
+			|   |
+			O   |
+		   /|   |
+			    |
+				|
 		==============
 	"
 	}else if echoue == 6 {
