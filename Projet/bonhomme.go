@@ -8,7 +8,7 @@ func Error(echoue){ // sur le main il faut créé une boucle ou à chaque echec 
 		    |   |
 		    O   |
 	       /|\  |
-		    /\  |
+			/\  |
 		        |
 		==============
 		Perdu
