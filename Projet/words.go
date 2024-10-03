@@ -1,14 +1,15 @@
 package hangman
 
-func Words(leter string, mot string) bool {
+func Words(Reponse string, mot string) bool {
 	result := false
-	for i := 0; i < len(mot); i++ {
-		if leter == string(mot[i]) {
-
+	if LetterOrWords(Reponse) == false {
+		for i := 0; i < len(mot); i++ {
+			if leter == string(mot[i]) {
+			
+			}
 		}
-
+		return result
 	}
-	return result
 }
 
 func LetterOrWords(??) bool{
