@@ -1,21 +1,29 @@
 package hangman
 
-func Words(Reponse string, mot string) bool {
-	result := false
+func Words(Reponse string, mot string) string {
+	result := ""
 	if LetterOrWords(Reponse) == false {
 		for i := 0; i < len(mot); i++ {
-			if leter == string(mot[i]) {
-			
+			if reponse == string(mot[i]) {
 			}
 		}
 		return result
+	}else{
+		for  i := 0; i < len(mot); i++ {
+			if reponse == string(mot[i]) {
+				result = ""
+			}
+		}
+
 	}
 }
 
-func LetterOrWords(??) bool{
-	if len(??) <= 1 {
-		return false
+func LetterOrWords(??) int{
+	if len(??) > 1 {
+		return 2
+	}else if  len(??) == 1 {
+		return 1
 	}else{
-		return true
+		return  0
 	}
 }
