@@ -1,16 +1,12 @@
 package hangman
 
-func Words(leter, mot) { // il va manquer la longueur du mot.
+func Words(leter rune, mot string) bool {
 	result := false
 	for i := 0; i < len(mot); i++ {
 		if leter == mot(i) {
-			// faire une boucle pour verifier chaque lettre
+
 		}
 
 	}
-
+	return result
 }
-
-//leter := os.Args[1:]
-//hangman.Words(leter, hangman.Exfiltration)
-//}
