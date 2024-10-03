@@ -1,8 +1,5 @@
 package main
 
-<<<<<<< HEAD
-func main() {
-=======
 import (
 	"hangman"
 	"os"
@@ -11,5 +8,4 @@ import (
 func main() {
 	leter := os.Args[1:]
 	hangman.Words(leter, hangman.Exfiltration)
->>>>>>> words
 }

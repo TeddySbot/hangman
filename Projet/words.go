@@ -1,10 +1,5 @@
 package hangman
 
-<<<<<<< HEAD
-func main() {
-
-}
-=======
 func Words(leter, mot) { // il va manquer la longueur du mot.
 	result := false
 	for i := 0; i < len(mot); i++ {
@@ -19,4 +14,3 @@ func Words(leter, mot) { // il va manquer la longueur du mot.
 //leter := os.Args[1:]
 //hangman.Words(leter, hangman.Exfiltration)
 //}
->>>>>>> words
