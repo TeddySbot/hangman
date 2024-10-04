@@ -12,7 +12,7 @@ func Words(Reponse, mot string, PointM int) int {
 			return PointM
 		}
 	} else if LetterOrWords(Reponse) == 1 {
-		fmt.Print(Affiche_mot(Reponse, mot))
+		fmt.Println(Affiche_mot(Reponse, mot))
 		return PointM
 	} else {
 		// Pour redemander si ya aucune truc
