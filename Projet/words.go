@@ -2,17 +2,17 @@ package hangman
 
 import "fmt"
 
-func Words(Reponse, mot string, PointM int) int {
+func Words(Reponse, mot, incomplet string, PointM int) string {
 	if LetterOrWords(Reponse) == 2 {
 		if Reponse == mot {
-			PointM = 777
+			PointM = "777"
 			return PointM // mettre quelque chose pour allez à la scène de victoire
 		} else {
-			PointM++
+			PointM = 
 			return PointM
 		}
 	} else if LetterOrWords(Reponse) == 1 {
-		fmt.Println(Affiche_mot(Reponse, mot))
+		fmt.Println(Affiche_mot(Reponse, mot, incomplet))
 		return PointM
 	} else {
 		// Pour redemander si ya aucune truc
@@ -30,14 +30,13 @@ func LetterOrWords(Reponse string) int {
 	}
 }
 
-func Affiche_mot(i, mot string) string {
+func Affiche_mot(i, mot, incomplet string) string {
 	new_word := ""
-	for _, char := range mot {
+	for index, char := range mot {
 		if i == string(char) {
 			new_word += " " + i
-		} else {
-			new_word += " " + "_"
 		}
+		new_word += " " + string(incomplet[index])
 	}
 	return new_word
 }
