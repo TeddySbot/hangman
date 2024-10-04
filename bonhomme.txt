@@ -2,7 +2,7 @@ package hangman
 
 func Error(echoue){ // sur le main il faut créé une boucle ou à chaque echec de lettre tu rajoute 1
 	result := ""
-	if echoue == 10 {
+	if echoue == 0 {
 		result = "
 		--------+
 		    |   |
@@ -13,7 +13,7 @@ func Error(echoue){ // sur le main il faut créé une boucle ou à chaque echec 
 		==============
 		Perdu
 		"
-	}else if echoue == 9 {
+	}else if echoue == 1 {
 		result = "
 			--------+
 				|   |
@@ -23,7 +23,7 @@ func Error(echoue){ // sur le main il faut créé une boucle ou à chaque echec 
 					|
 			==============
 			"
-	}else if echoue == 8 {
+	}else if echoue == 2 {
 		result = "
 		--------+
 			|   |
@@ -33,7 +33,7 @@ func Error(echoue){ // sur le main il faut créé une boucle ou à chaque echec 
 				|
 		==============
 		"
-	}else if echoue == 7 {
+	}else if echoue == 3 {
 		result = "
 		--------+
 			|   |
@@ -43,7 +43,7 @@ func Error(echoue){ // sur le main il faut créé une boucle ou à chaque echec 
 				|
 		==============
 	"
-	}else if echoue == 6 {
+	}else if echoue == 4 {
 			result = "
 		--------+
 			|   |
@@ -63,7 +63,7 @@ func Error(echoue){ // sur le main il faut créé une boucle ou à chaque echec 
 				|
 		==============
 	"
-	}else if echoue == 4 {
+	}else if echoue == 6 {
 		result = "
 		--------+
 			|   |
@@ -73,7 +73,7 @@ func Error(echoue){ // sur le main il faut créé une boucle ou à chaque echec 
 				|
 		==============
 	"
-	}else if echoue == 3 {
+	}else if echoue == 7 {
 		result = "
 		--------+
 			    |
@@ -83,7 +83,7 @@ func Error(echoue){ // sur le main il faut créé une boucle ou à chaque echec 
 				|
 		==============
 	"
-	}else if echoue == 2 {
+	}else if echoue == 8 {
 		result = "
 			    |
 			    |
@@ -92,11 +92,11 @@ func Error(echoue){ // sur le main il faut créé une boucle ou à chaque echec 
 				|
 		==============
 	"
-	}else if echoue == 1 {
+	}else if echoue == 9 {
 		result = "
 		==============
 	"
-	}else if == 0{
+	}else if == 10{
 		result = "[Je suis trop fort]"
 	}else if == 777 {
 		result = "Victoire"
