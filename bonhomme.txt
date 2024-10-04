@@ -98,6 +98,8 @@ func Error(echoue){ // sur le main il faut créé une boucle ou à chaque echec 
 	"
 	}else if == 0{
 		result = "[Je suis trop fort]"
+	}else if == 777 {
+		result = "Victoire"
 	}else{
 		result = "error"
 	}
