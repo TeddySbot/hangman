@@ -13,7 +13,7 @@ func main() {
 		return
 	}
 
-	echec := 10
+	//echec := 10
 	PointM := 10
 	incomplet := ""
 	for range mot {
@@ -21,27 +21,30 @@ func main() {
 	}
 	fmt.Println("Mot à deviner :", incomplet)
 
-	for echec > 0 && PointM != 777 {
+	for PointM > 0 && PointM != 777 { // ici
 		fmt.Print("Choisissez une lettre : ")
 		fmt.Scan(&i)
 		result, newPointM := hangman.Words(i, mot, incomplet, PointM)
 
 		if newPointM == 777 {
 			fmt.Println(hangman.Bonhomme(newPointM))
-			fmt.Println("Vous avez gagné !")
+			fmt.Println(" ============================== \n | `(*>﹏<*)′ vous avez gagné | \n ==============================")
 			return
 		} else {
-			incomplet = result
-			fmt.Println("État actuel du mot :", incomplet) // Affichez l'état actuel du mot
+			//incomplet = result
+			fmt.Println(hangman.Bonhomme(PointM), "\n", "État actuel du mot :", result) // Affichez l'état actuel du mot
 		}
 
 		if result == incomplet {
-			echec--
-			fmt.Println(hangman.Bonhomme(echec))
+			PointM--                              // ici
+			fmt.Println(hangman.Bonhomme(PointM)) //ici
+		} else {
+			incomplet = result
+			//fmt.Println(hangman.Bonhomme(PointM)) //ici
 		}
 	}
 
-	if echec == 0 {
+	if PointM == 0 { // ici
 		fmt.Println("Vous avez perdu ! Le mot était :", mot)
 	}
 }
