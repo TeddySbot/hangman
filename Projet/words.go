@@ -3,16 +3,16 @@ package hangman
 func Words(Reponse, mot, incomplet string, PointM int) (string, int) {
 	if LetterOrWords(Reponse) == 2 {
 		if Reponse == mot {
-			return incomplet, 777 // Indique que le joueur a gagné
+			return incomplet, 777 // Indique a gagné, je crois.
 		} else {
-			PointM-- // Décrémente le nombre de points pour une mauvaise réponse
+			PointM-- // pour retirer le nombre de fois que les personnes peuvent jouer.
 			return incomplet, PointM
 		}
 	} else if LetterOrWords(Reponse) == 1 {
 		incomplet = Affiche_mot(Reponse, mot, incomplet)
 		return incomplet, PointM
 	} else {
-		return incomplet, PointM // Pour redemander si aucune entrée valide
+		return incomplet, PointM
 	}
 }
 
@@ -27,11 +27,11 @@ func LetterOrWords(Reponse string) int {
 }
 
 func Affiche_mot(i, mot, incomplet string) string {
-	incompletRunes := []rune(incomplet) // Convertit incomplet en runes pour modification
+	incompletRunes := []rune(incomplet) // cherche sur internet si tu comprends pas.
 	for index, char := range mot {
 		if i == string(char) {
-			incompletRunes[index] = char // Remplace le tiret par la lettre correcte
+			incompletRunes[index] = char // retire par la lettre ok hugo ?
 		}
 	}
-	return string(incompletRunes) // Convertit le tableau de runes en chaîne
+	return string(incompletRunes) // cela met en caractererer un truc du genre le truc à la base un tableau.
 }

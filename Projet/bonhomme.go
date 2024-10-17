@@ -15,8 +15,9 @@ func Bonhomme(PointM int) string {
 	}
 
 	// modele trouver sur internet
-
-	if PointM < 0 || PointM >= len(states) {
+	if PointM == 777 {
+		return ""
+	} else if PointM < 0 || (PointM >= len(states)) {
 		return "error"
 	}
 	return states[PointM]
