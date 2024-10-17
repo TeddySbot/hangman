@@ -17,9 +17,9 @@ func main() {
 	PointM := 10
 	incomplet := ""
 	for range mot {
-		incomplet += "_ "
+		incomplet += "_"
 	}
-	fmt.Println(incomplet)
+	fmt.Println("Mot à deviner :", incomplet)
 
 	for echec > 0 && PointM != 777 {
 		fmt.Print("Choisissez une lettre : ")
@@ -32,6 +32,7 @@ func main() {
 			return
 		} else {
 			incomplet = result
+			fmt.Println("État actuel du mot :", incomplet) // Affichez l'état actuel du mot
 		}
 
 		if result == incomplet {

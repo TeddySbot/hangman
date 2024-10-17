@@ -27,13 +27,11 @@ func LetterOrWords(Reponse string) int {
 }
 
 func Affiche_mot(i, mot, incomplet string) string {
-	new_word := ""
+	incompletRunes := []rune(incomplet) // Convertit incomplet en runes pour modification
 	for index, char := range mot {
 		if i == string(char) {
-			new_word += " " + i
-		} else {
-			new_word += " " + string(incomplet[index*2]) // Pour correspondre à l'espacement
+			incompletRunes[index] = char // Remplace le tiret par la lettre correcte
 		}
 	}
-	return new_word
+	return string(incompletRunes) // Convertit le tableau de runes en chaîne
 }
