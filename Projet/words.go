@@ -5,7 +5,6 @@ import "fmt"
 func Words(Reponse, mot, incomplet string, PointM int) string {
 	if LetterOrWords(Reponse) == 2 {
 		if Reponse == mot {
-			PointM = "777"
 			return PointM // mettre quelque chose pour allez à la scène de victoire
 		} else {
 			PointM = 
