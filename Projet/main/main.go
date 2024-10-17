@@ -48,3 +48,4 @@ func main() {
 		fmt.Println("Vous êtes pendu ! Le mot était :", mot)
 	}
 }
+
