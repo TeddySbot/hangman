@@ -22,13 +22,13 @@ func main() {
 		result := hangman.Words(i, mot, incomplet, PointM)
 		if hangman.Test_return(result, incomplet) {
 			echec--
-			hangman.bonhomme(echec)
+			hangman.Bonhomme(echec)
 		} else if result == mot {
 			PointM = 777
-			hangman.bonhomme(PointM)
+			hangman.Bonhomme(PointM)
 		} else {
 			fmt.Print(result)
-			hangman.bonhomme(echec)
+			hangman.Bonhomme(echec)
 		}
 	}
 }
