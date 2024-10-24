@@ -16,7 +16,7 @@ cd /Users/NameUsers/Desktop/
 ```powershell
 git clone https://ytrack.learn.ynov.com/git/salhugo/hangman-classic.git
 ```
-- Déplacer vous en suivant ce chemain ```/hangman-classic/projet/main```
+- Déplacer vous en suivant ce chemin ```/hangman-classic/projet/main```
 ```powershell
 cd /hangman-classic/projet/main
 ```
