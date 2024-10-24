@@ -3,9 +3,6 @@ package hangman
 // Tableau pour stocker les lettres choisies
 var lettresChoisies []string
 
-// Tableau pour stocker les caractères non valides
-var characters []string
-
 // AjouterLettre ajoute une lettre au tableau et vérifie si elle a déjà été choisie
 func AjouterLettre(lettre string) bool {
 	if CharactereLettre(lettre) {
