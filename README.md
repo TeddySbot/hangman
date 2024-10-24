@@ -4,7 +4,7 @@
 
 ## CONTEXTE:
 
-### Notre projet consiste à refaire le jeu du pendu avec du Golang, On à renontrer plusieurs problèmes, après résolution des problèmes le pendu est enfn fonctionnel.
+### Notre projet consiste à refaire le jeu du pendu avec du Golang. Nous avons rencontré plusieurs problèmes, mais après les avoir résolus, le pendu est enfin fonctionnel.
 
 POUR LANCER LE PROJET:
 - Ouvrez un teminal 
