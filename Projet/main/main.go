@@ -25,6 +25,16 @@ func main() {
 	for tentatives > 0 && Point != 777 { // ici
 		fmt.Print("Choisissez une lettre : ")
 		fmt.Scan(&i)
+
+		if !hangman.AjouterLettre(i) {
+			fmt.Println("Charactère déjà tester. Essayez une autre lettre.")
+			continue
+		}
+		if !hangman.CharactereLettre(i) {
+			fmt.Println("Erreur ceci n'est pas une lettre, Essayez-en une autre.")
+			continue
+		}
+
 		result, newPointM, newtenta := hangman.Words(i, mot, incomplet, Point, tentatives)
 
 		if newPointM == 777 {
