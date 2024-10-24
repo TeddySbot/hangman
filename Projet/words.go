@@ -1,5 +1,7 @@
 package hangman
 
+import "math/rand"
+
 func Words(Reponse, mot, incomplet string, PointM int) (string, int) {
 	if LetterOrWords(Reponse) == 2 {
 		if Reponse == mot {
@@ -31,6 +33,7 @@ func LetterOrWords(Reponse string) int {
 }
 
 func Affiche_mot(i, mot, incomplet string) string {
+	mynumber := Alea(mynumber, mot)
 	incompletRunes := []rune(incomplet) // cherche sur internet si tu comprends pas.
 	for index, char := range mot {
 		if i == string(char) {
@@ -38,4 +41,9 @@ func Affiche_mot(i, mot, incomplet string) string {
 		}
 	}
 	return string(incompletRunes) // cela met en caractererer un truc du genre le truc à la base un tableau.
+}
+
+func Alea(mynumber int,  mot string) int {
+
+	mynumber = rand.Intn(range[mot])
 }
