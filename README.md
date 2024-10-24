@@ -1,11 +1,28 @@
-# Hangman
+# **HANGMAN-CLASSIC**
 
-Notre groupe : Mathéo Maussant, Teddy Le Moal, Hugo Salinas--Marty
+## Notre groupe : MAUSSANT Mathéo , LE MOAL Teddy , SALINAS--MARTY Hugo
 
-Pour lancer le programme :
+## CONTEXTE:
+
+### Notre projet consiste à refaire le jeu du pendu avec du Golang, On à renontrer plusieurs problèmes, après résolution des problèmes le pendu est enfn fonctionnel.
+
+POUR LANCER LE PROJET:
+- Ouvrez un teminal 
+- Déplacez-vous dans votre bureau 
 ```powershell
-cd /Projet/main/
+cd /Users/NameUsers/Desktop/
 ```
+- Cloner le dossier du projet 
 ```powershell
-go run main.go
+git clone https://ytrack.learn.ynov.com/git/salhugo/hangman-classic.git
 ```
+- Déplacer vous en suivant ce chemain ```/hangman-classic/projet/main```
+```powershell
+cd /hangman-classic/projet/main
+```
+- Lancer le jeu 
+```powershell
+go run .\main.go
+```
+- Vous pouvez maintenant jouer au jeu, Bonne partie à vous!
+
