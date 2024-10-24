@@ -10,6 +10,10 @@ func Words(Reponse, mot, incomplet string, PointM int) (string, int) {
 		}
 	} else if LetterOrWords(Reponse) == 1 {
 		incomplet = Affiche_mot(Reponse, mot, incomplet)
+		if incomplet == mot {
+			PointM = 777
+			return incomplet, PointM
+		}
 		return incomplet, PointM
 	} else {
 		return incomplet, PointM

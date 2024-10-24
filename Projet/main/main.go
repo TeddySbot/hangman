@@ -32,12 +32,12 @@ func main() {
 			return
 		} else {
 			//incomplet = result
-			fmt.Println(hangman.Bonhomme(PointM), "\n", "État actuel du mot :", result, "\n", "Il vous reste", PointM-1, "tentative.") // Affichez l'état actuel du mot
+			fmt.Println(hangman.Bonhomme(newPointM), "\n", "État actuel du mot :", result, "\n", "Il vous reste", PointM-1, "tentative.") // Affichez l'état actuel du mot
 		}
 
 		if result == incomplet {
-			PointM--                              // ici
-			fmt.Println(hangman.Bonhomme(PointM)) //ici
+			PointM--
+			fmt.Println(hangman.Bonhomme(PointM))
 		} else {
 			incomplet = result
 			//fmt.Println(hangman.Bonhomme(PointM)) //ici
@@ -48,4 +48,3 @@ func main() {
 		fmt.Println("Vous êtes pendu ! Le mot était :", mot)
 	}
 }
-
