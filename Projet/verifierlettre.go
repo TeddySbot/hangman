@@ -21,8 +21,8 @@ func CharactereLettre(lettre string) bool {
 }
 
 // Contient vérifie si une lettre a déjà été choisie
-func Contient(lettres []string, lettre string) bool {
-	for _, l := range lettres {
+func Contient(lettresChoisies []string, lettre string) bool {
+	for _, l := range lettresChoisies {
 		if l == lettre {
 			return true
 		}
