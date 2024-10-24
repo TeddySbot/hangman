@@ -29,7 +29,7 @@ func main() {
 		if newPointM == 777 {
 			fmt.Println(hangman.Bonhomme(newPointM))
 			fmt.Println(hangman.Bonhomme(newPointM), "\n", "le mot etait :", result, "\n")
-			fmt.Println(" ============================== \n | `(*>﹏<*)′ vous avez gagné | \n ==============================") // c chiant quand quelqu'un fait tous foirée.
+			fmt.Println(" ============================== \n | `(*>﹏<*)′ vous avez gagné | \n ==============================")
 			return
 		} else {
 			//incomplet = result
