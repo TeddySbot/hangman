@@ -1,22 +1,22 @@
 package hangman
 
-func Words(Reponse, mot, incomplet string, PointM int) (string, int) {
+func Words(Reponse, mot, incomplet string, Point, tentatives int) (string, int, int) {
 	if LetterOrWords(Reponse) == 2 {
 		if Reponse == mot {
-			return incomplet, 777 // Indique a gagné, je crois.
+			Point = 777
+			return incomplet, Point, tentatives // Indique a gagné, je crois.
 		} else {
-			PointM-- // pour retirer le nombre de fois que les personnes peuvent jouer.
-			return incomplet, PointM
+			tentatives -= 2 // pour descendre le nombre de tentatives.
+			return incomplet, Point, tentatives
 		}
-	} else if LetterOrWords(Reponse) == 1 {
+	} else {
 		incomplet = Affiche_mot(Reponse, mot, incomplet)
 		if incomplet == mot {
-			PointM = 777
-			return incomplet, PointM
+			Point = 777
+			return incomplet, Point, tentatives
+		} else {
+			return incomplet, Point, tentatives
 		}
-		return incomplet, PointM
-	} else {
-		return incomplet, PointM
 	}
 }
 
@@ -31,11 +31,11 @@ func LetterOrWords(Reponse string) int {
 }
 
 func Affiche_mot(i, mot, incomplet string) string {
-	incompletRunes := []rune(incomplet) // cherche sur internet si tu comprends pas.
+	incompletRunes := []rune(incomplet)
 	for index, char := range mot {
 		if i == string(char) {
-			incompletRunes[index] = char // retire par la lettre ok hugo ?
+			incompletRunes[index] = char
 		}
 	}
-	return string(incompletRunes) // cela met en caractererer un truc du genre le truc à la base un tableau.
+	return string(incompletRunes)
 }

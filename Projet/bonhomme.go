@@ -1,6 +1,6 @@
 package hangman
 
-func Bonhomme(PointM int) string {
+func Bonhomme(Point, tentatives int) string {
 	states := []string{
 		"=========\n|/  |\n|   O\n|  /|\\\n|  / \\\n|\n===========",
 		"=========\n|/  |\n|   O\n|  /|\\\n|  /\n|\n===========",
@@ -12,13 +12,14 @@ func Bonhomme(PointM int) string {
 		"=========\n|\n|\n|\n|\n|\n===========",
 		"=========\n|\n|\n|\n|\n|",
 		"=========",
+		"",
 	}
 
 	// modele trouver sur internet
-	if PointM == 777 {
-		return ""
-	} else if PointM < 0 || (PointM >= len(states)) {
-		return "error"
+	if Point == 777 {
+		return " ============================== \n | `(*>﹏<*)′ vous avez gagné | \n =============================="
+	} else if tentatives < 0 || (tentatives >= len(states)) {
+		return "erreur"
 	}
-	return states[PointM]
+	return states[tentatives]
 }
