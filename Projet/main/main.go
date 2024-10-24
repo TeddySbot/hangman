@@ -26,15 +26,9 @@ func main() {
 		fmt.Scan(&i)
 		result, newPointM := hangman.Words(i, mot, incomplet, PointM)
 
-		if result == mot {
-			fmt.Println(hangman.Bonhomme(newPointM), "\n", "le mot etait :", result, "\n")
-			fmt.Println(hangman.Bonhomme(newPointM))
-			fmt.Println(" ============================== \n | `(*>﹏<*)′ vous avez gagné | \n ==============================")
-			return
-		}
-
 		if newPointM == 777 {
 			fmt.Println(hangman.Bonhomme(newPointM))
+			fmt.Println(hangman.Bonhomme(newPointM), "\n", "le mot etait :", result, "\n")
 			fmt.Println(" ============================== \n | `(*>﹏<*)′ vous avez gagné | \n ==============================")
 			return
 		} else {
