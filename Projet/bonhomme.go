@@ -18,7 +18,7 @@ func Bonhomme(PointM int) string {
 	if PointM == 777 {
 		return ""
 	} else if PointM < 0 || (PointM >= len(states)) {
-		return "error"
+		return ""
 	}
 	return states[PointM]
 }
