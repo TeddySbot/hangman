@@ -39,3 +39,5 @@ func Affiche_mot(i, mot, incomplet string) string {
 	}
 	return string(incompletRunes)
 }
+
+// fonction pour nombre aleatoire pour donner indice sur le jeux.
