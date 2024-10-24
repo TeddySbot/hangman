@@ -13,21 +13,12 @@ func AjouterLettre(lettre string) bool {
 			lettresChoisies = append(lettresChoisies, lettre)
 			return true // Lettre ajoutée
 		}
-		return false // Lettre déjà choisie
-	} else {
-		if !Contient(characters, lettre) {
-			characters = append(characters, lettre)
-			return true // Caractère non valide ajouté
-		}
-		return false // Caractère déjà ajouté
 	}
+	return false // Lettre déjà choisie
 }
 
 // CharactereLettre vérifie si la lettre est une lettre de l'alphabet
 func CharactereLettre(lettre string) bool {
-	if len(lettre) != 1 {
-		return false // Vérifie que c'est un seul caractère
-	}
 	r := rune(lettre[0])
 	return (r >= 'A' && r <= 'Z') || (r >= 'a' && r <= 'z') // Retourne true si c'est une lettre
 }

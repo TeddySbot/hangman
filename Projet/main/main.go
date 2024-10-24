@@ -28,11 +28,9 @@ func main() {
 
 		if !hangman.AjouterLettre(i) {
 			fmt.Println("Charactère déjà tester. Essayez une autre lettre.")
-			continue
 		}
 		if !hangman.CharactereLettre(i) {
 			fmt.Println("Erreur ceci n'est pas une lettre, Essayez-en une autre.")
-			continue
 		}
 
 		result, newPointM, newtenta := hangman.Words(i, mot, incomplet, Point, tentatives)
@@ -41,8 +39,7 @@ func main() {
 			fmt.Println("\n", "le mot etait :", result, "\n", hangman.Bonhomme(newPointM, newtenta))
 			return
 		} else {
-			if result == incomplet {
-				fmt.Println(hangman.Bonhomme(newPointM, newtenta))
+			if result == incomplet && tentatives == newtenta {
 				newtenta--
 			} else {
 				incomplet = result
