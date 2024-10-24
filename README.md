@@ -4,9 +4,10 @@
 
 ## CONTEXTE:
 
-### Notre projet consiste à refaire le jeu du pendu avec du Golang, On à renontrer plusieurs problèmes, après résolution des problèmes le pendu est enfn fonctionnel.
+### Notre projet consiste à refaire le jeu du pendu avec du Golang. Nous avons rencontré plusieurs problèmes, mais après les avoir résolus, le pendu est enfin fonctionnel.
 
 POUR LANCER LE PROJET:
+- Avoir installer git et golang au préalable
 - Ouvrez un teminal 
 - Déplacez-vous dans votre bureau 
 ```powershell
@@ -16,7 +17,7 @@ cd /Users/NameUsers/Desktop/
 ```powershell
 git clone https://ytrack.learn.ynov.com/git/salhugo/hangman-classic.git
 ```
-- Déplacer vous en suivant ce chemain ```/hangman-classic/projet/main```
+- Déplacer vous en suivant ce chemin ```/hangman-classic/projet/main```
 ```powershell
 cd /hangman-classic/projet/main
 ```
